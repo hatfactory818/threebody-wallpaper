@@ -1,0 +1,7 @@
+{
+  "uuid": "three-body-wallpaper@hat-factory",
+  "name": "Three Body Wallpaper",
+  "description": "GNOME Shell wallpaper host for the three-body dynamic wallpaper",
+  "shell-version": ["45", "46", "47", "48"],
+  "version": 1
+}
